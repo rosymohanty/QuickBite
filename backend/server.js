@@ -32,10 +32,7 @@ connectDB().catch(err => {
 // ================= CORS CONFIGURATION =================
 const allowedOrigins = [
   "http://localhost:5173",
-  "http://localhost:3000",
   "http://localhost:4000",
-  "https://food-delivery-tawny-zeta.vercel.app",
-  "https://food-delivery-qjqi.onrender.com",
 ];
 
 app.use(cors({
